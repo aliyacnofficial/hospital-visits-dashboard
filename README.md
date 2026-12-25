@@ -39,7 +39,7 @@ This project transforms raw patient visit records into a summary dashboard for o
 
 ## Dashboard Preview
 
-hospital dashboard.png
+![Hospital Visits Dashboard](hospital%20dashboard.png)
 
 ## Key Business Insights
 
